@@ -14,9 +14,9 @@ Arabic and English, right to left and left to right, from the database schema to
 
 ## At a glance
 
-| 100,000+ | 257 | 825 | 1,026 | 37 |
+| 230,000+ | 257 | 825 | 1,026 | 37 |
 | :---: | :---: | :---: | :---: | :---: |
-| lines of TypeScript shipped | REST endpoints in production | bilingual recipes on Zaytoun | page atlas, registered with the National Library of Jordan | certifications, 16 from Anthropic |
+| lines of code across my projects | REST endpoints in production | bilingual recipes on Zaytoun | page atlas, registered with the National Library of Jordan | certifications, 16 from Anthropic |
 
 ---
 
