@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/header.svg" alt="Faris Hamdan, software and AI engineer" width="100%">
+<img src="./assets/hero.svg" alt="Faris Hamdan, software and AI engineer" width="100%">
 
 <br>
 
