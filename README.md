@@ -22,9 +22,9 @@ models behave, and I compiled a 1,026 page atlas of the world.
 
 ## At a glance
 
-| 230,000+ | 257 | 825 | 1,026 | 3 | 37 |
+| 230,000+ | 257 | 1,272+ | 1,026 | 3 | 37 |
 | :---: | :---: | :---: | :---: | :---: | :---: |
-| lines of code across my projects | REST endpoints in production | bilingual recipes on Zaytoun | page atlas, registered with the National Library of Jordan | research manuscripts on language models and data | certifications, 16 from Anthropic |
+| lines of code across my projects | REST endpoints in production | recipes on Zaytoun | page atlas, registered with the National Library of Jordan | research manuscripts on language models and data | certifications, 16 from Anthropic |
 
 ---
 
@@ -45,7 +45,7 @@ payments and a full admin panel. Built solo, schema to production.
 ![PWA](https://img.shields.io/badge/PWA-5A0FC8?style=flat-square&logo=pwa&logoColor=white)
 
 ### [Zaytoun](https://github.com/faresadel07/zaytoun) · [zaytoun.online](https://zaytoun.online)
-A food culture platform with 825 recipes across 29 cuisines in Arabic and English, the Arab
+A food culture platform in Arabic and English with 1,272+ recipes, the Arab
 kitchen, a chef hall, world markets, nutrition tools and a skills academy. Content pipelines
 translated 668 recipes and generate the sitemap, icons and social images.
 
@@ -217,8 +217,11 @@ AI is part of how I build, how I test and what I research: I ship AI features in
 
 **Payments and email**
 
-![Lemon Squeezy](https://img.shields.io/badge/Lemon%20Squeezy-FFC233?style=flat-square&logo=lemonsqueezy&logoColor=black)
+![Stripe](https://img.shields.io/badge/Stripe-635BFF?style=flat-square&logo=stripe&logoColor=white)
+![Apple Pay](https://img.shields.io/badge/Apple%20Pay-000000?style=flat-square&logo=applepay&logoColor=white)
+![Google Pay](https://img.shields.io/badge/Google%20Pay-4285F4?style=flat-square&logo=googlepay&logoColor=white)
 ![PayPal](https://img.shields.io/badge/PayPal-003087?style=flat-square&logo=paypal&logoColor=white)
+![Lemon Squeezy](https://img.shields.io/badge/Lemon%20Squeezy-FFC233?style=flat-square&logo=lemonsqueezy&logoColor=black)
 ![Resend](https://img.shields.io/badge/Resend-000000?style=flat-square&logo=resend&logoColor=white)
 
 **Developer tools**
