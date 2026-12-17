@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/header.svg" alt="Faris Hamdan, full stack developer" width="100%">
+<img src="./assets/header.svg" alt="Faris Hamdan, software and AI engineer" width="100%">
 
 <br>
 
@@ -13,27 +13,58 @@
 
 </div>
 
-I build complete products on my own: the database, the API, the interface, the AI layer
-and the deploy. Most of what I ship works in two languages and two directions, Arabic right
-to left and English left to right, from the first commit. I also research how large language
-models behave, and I compiled a 1,026 page atlas of the world.
+I am a founder and a software and AI engineer. I build complete products on my own: the database, the API, the interface, the AI layer
+and the deploy. Most of what I ship works in Arabic and English, right to left and left to
+right, from the first commit. I also evaluate and research large language models, and I
+compiled a photographic atlas of the world registered with the National Library of Jordan.
 
 ---
 
-## At a glance
+## What I can build for you
 
-| 230,000+ | 257 | 1,272+ | 1,026 | 3 | 37 |
-| :---: | :---: | :---: | :---: | :---: | :---: |
-| lines of code across my projects | REST endpoints in production | recipes on Zaytoun | page atlas, registered with the National Library of Jordan | research manuscripts on language models and data | certifications, 16 from Anthropic |
+If it runs in a browser or on a phone, I can design it, build it and launch it.
+
+![Websites](https://img.shields.io/badge/Websites-ef4444?style=flat-square) Business and company websites, landing pages, portfolios, personal brand sites, restaurant and cafe sites, QR code menus, blogs and content sites, all fast, responsive and bilingual when needed
+
+![Web apps and SaaS](https://img.shields.io/badge/Web%20apps%20and%20SaaS-f97316?style=flat-square) Complete platforms with accounts, subscriptions and roles, writing and publishing tools, learning platforms with courses and verifiable certificates, student portals, community features, installable mobile first PWAs
+
+![Online stores](https://img.shields.io/badge/Online%20stores-f59e0b?style=flat-square) Storefronts with catalogs, carts and checkout, ordering through WhatsApp and Instagram, payments with Stripe, PayPal, Lemon Squeezy, Apple Pay and Google Pay
+
+![Systems and backend](https://img.shields.io/badge/Systems%20and%20backend-22c55e?style=flat-square) Database design in PostgreSQL and MySQL, REST APIs, sign in with email, Google and Apple, admin panels and analytics dashboards, inventory and point of sale systems, file storage, transactional email, PDF, DOCX and EPUB generation
+
+![AI products](https://img.shields.io/badge/AI%20products-06b6d4?style=flat-square) AI writing assistants, translation and summarization, chat assistants, AI image generation, text to speech and audiobooks, AI reports and decision support, agents and MCP integrations with Claude
+
+![AI evaluation](https://img.shields.io/badge/AI%20evaluation-3b82f6?style=flat-square) Red teaming, RLHF rating and ranking, prompt engineering, cross lingual quality checks in Arabic and English
+
+![AI video and visuals](https://img.shields.io/badge/AI%20video%20and%20visuals-8b5cf6?style=flat-square) AI video with Higgsfield, Kling and Seedance, generated imagery, social graphics in Figma, Canva and Adobe Express
+
+![Design and motion](https://img.shields.io/badge/Design%20and%20motion-d946ef?style=flat-square) UI and UX design, design systems, animation with GSAP and Framer Motion, WebGL and 3D effects, logos and visual identity
+
+![Arabic and localization](https://img.shields.io/badge/Arabic%20and%20localization-ec4899?style=flat-square) Right to left interfaces, full Arabic and English localization, translation pipelines, Arabic safe PDF export
+
+![Data and research](https://img.shields.io/badge/Data%20and%20research-14b8a6?style=flat-square) Data analysis in Python, web scraping and data pipelines, statistics and research papers, discrete event simulation, interactive charts
+
+![Publishing](https://img.shields.io/badge/Publishing-eab308?style=flat-square) Books and print ready layouts, e-books, technical reports and documentation, study guides and course material
+
+![Automation and integrations](https://img.shields.io/badge/Automation%20and%20integrations-0ea5e9?style=flat-square) Workflow automation, connecting apps through APIs and webhooks, scheduled jobs, data syncing, WhatsApp and email flows, browser automation
+
+![Cloud and DevOps](https://img.shields.io/badge/Cloud%20and%20DevOps-6366f1?style=flat-square) Docker, CI and CD with GitHub Actions, environments and secrets, monitoring and error tracking, backups and disaster recovery plans
+
+![Security](https://img.shields.io/badge/Security-dc2626?style=flat-square) Security audits, OAuth and session hardening, rate limiting, input validation, protection against common web attacks
+
+![Quality and testing](https://img.shields.io/badge/Quality%20and%20testing-16a34a?style=flat-square) Automated end to end testing with Playwright, accessibility checks, cross browser and phone testing, performance budgets
+
+![Product and strategy](https://img.shields.io/badge/Product%20and%20strategy-a16207?style=flat-square) Turning an idea into a plan and a launched MVP, pricing and subscription models, landing page copy, user feedback loops
+
+![Launch and growth](https://img.shields.io/badge/Launch%20and%20growth-64748b?style=flat-square) Hosting on Vercel, Railway, Netlify, Supabase and GitHub Pages, domains, DNS and email, SEO and structured data, performance audits, analytics, ongoing maintenance
 
 ---
 
 ## Flagship work
-
 ### [Plotzy](https://github.com/faresadel07/plotzy) · [plotzy.co](https://plotzy.co)
 A complete bilingual platform that takes a writer from a blank page to a published book.
 Chapter editor with a custom pagination engine, AI writing assistant, audiobook narration,
-cover designer, public library, a 27 lesson writing course with verifiable certificates,
+cover designer, public library, a full writing course with verifiable certificates,
 payments and a full admin panel. Built solo, schema to production.
 
 ![React](https://img.shields.io/badge/React-20232a?style=flat-square&logo=react&logoColor=61DAFB)
@@ -45,9 +76,9 @@ payments and a full admin panel. Built solo, schema to production.
 ![PWA](https://img.shields.io/badge/PWA-5A0FC8?style=flat-square&logo=pwa&logoColor=white)
 
 ### [Zaytoun](https://github.com/faresadel07/zaytoun) · [zaytoun.online](https://zaytoun.online)
-A food culture platform in Arabic and English with 1,272+ recipes, the Arab
+A food culture platform in Arabic and English: recipes from around the world, the Arab
 kitchen, a chef hall, world markets, nutrition tools and a skills academy. Content pipelines
-translated 668 recipes and generate the sitemap, icons and social images.
+translate the recipes and generate the sitemap, icons and social images.
 
 ![React](https://img.shields.io/badge/React%2019-20232a?style=flat-square&logo=react&logoColor=61DAFB)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
@@ -56,9 +87,9 @@ translated 668 recipes and generate the sitemap, icons and social images.
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
 
 ### God's Vast World · [godsvastworld.com](https://www.godsvastworld.com)
-A 1,026 page photographic atlas of 196 countries in Arabic and English editions, registered
-with the National Library of Jordan, with 2,261 licensed photographs. Its website opens on a
-hand written WebGL2 shader hero. [Free PDF editions](https://github.com/faresadel07/gods-vast-world-book).
+A photographic atlas of every country in the world, in Arabic and English editions, registered
+with the National Library of Jordan and illustrated with licensed photographs. Its website opens
+on a hand written WebGL2 shader hero. [Free PDF editions](https://github.com/faresadel07/gods-vast-world-book).
 
 ![Astro](https://img.shields.io/badge/Astro-BC52EE?style=flat-square&logo=astro&logoColor=white)
 ![WebGL](https://img.shields.io/badge/WebGL2-990000?style=flat-square&logo=webgl&logoColor=white)
@@ -70,7 +101,7 @@ hand written WebGL2 shader hero. [Free PDF editions](https://github.com/faresade
 
 | Project | What it is | Stack |
 | --- | --- | --- |
-| [Rafiq](https://github.com/faresadel07/rafiq) | Student super app concept: 94 portal services, campus map with shortest path routing and GPS, digital ID | React 19, Tailwind v4, OpenStreetMap |
+| [Rafiq](https://github.com/faresadel07/rafiq) | Student super app concept: university portal services, campus map with shortest path routing and GPS, digital ID | React 19, Tailwind v4, OpenStreetMap |
 | [Hidaya](https://github.com/faresadel07/hidaya) | Quran with tajweed and verse audio, mushaf reader, adhkar, tasbih, prayer times and qibla | React 19, PWA, Aladhan API |
 | [MedHistory](https://github.com/faresadel07/medhistory) | Clinical history taking and OSCE practice with an AI differential diagnosis report | React 19, Groq, Claude |
 | [SuperMarket System](https://github.com/faresadel07/supermarket-management-system) | Store and back office on MySQL with views, procedures, triggers and locked transactions | MySQL, Express, React |
@@ -85,29 +116,28 @@ hand written WebGL2 shader hero. [Free PDF editions](https://github.com/faresade
 
 ## Research
 
-**Both Sides of the Ledger: Benford's Law and Hysteresis in LLM Forgers and Auditors** · *Manuscript, 2026*
-Four open language models fabricated 140,447 expense amounts and all four violated Benford's law;
-asking them to pass a Benford test made every model worse. As auditors, three models showed
-hysteresis, clearing 28% to 80% of ledgers they always flag in isolation once the fraud level fell.
+**Both Sides of the Ledger: Benford's Law and Hysteresis in LLM Forgers and Auditors** · *Manuscript, 2026*<br>
+Tests whether open language models can fabricate convincing financial records and whether they can
+catch them. As forgers every model broke Benford's law, and as auditors their verdicts drifted with
+context, letting through ledgers they flag when judged alone.
 
-**Who Breaks the Deal? Collapsing Home Sales and Estate Agents in Ireland, 2022 to 2026** · *Manuscript, 2026*
-Linked 231 weekly listing snapshots to the national price register to follow 127,242 homes:
-14.0% of agreed first sales collapse within six months, and the worst fifth of agency offices
-collapse at 2.4 times the rate of the best after adjusting for location, energy rating and size.
+**Who Breaks the Deal? Collapsing Home Sales and Estate Agents in Ireland, 2022 to 2026** · *Manuscript, 2026*<br>
+Follows homes from their weekly listings to the national price register to measure which agreed
+sales collapse, and shows that the estate agency behind a sale matters even after adjusting for
+location, energy rating and size.
 
-**The Machine's Bat Problem: Self Specific Representations of AI Unique Situations in Open Language Models** · *Manuscript, 2026*
-Tested whether six open models represent situations such as shutdown or memory erasure differently
-when they happen to the model itself, using sparse autoencoders and residual stream analysis, with a
-placebo calibration that the standard test fails; 42 of 111 directions survived it (p = 5.5e-12).
+**The Machine's Bat Problem: Self Specific Representations of AI Unique Situations in Open Language Models** · *Manuscript, 2026*<br>
+Asks whether open models represent situations such as shutdown or memory erasure differently when
+they happen to the model itself, using sparse autoencoders, residual stream analysis and a stricter
+placebo calibration that the standard test fails.
 
 ---
 
 ## Publications
 
-**God's Vast World: A Photographic Atlas of the Countries of the World** · *First edition, 2026*
-Arabic and English editions, 1,026 pages, 196 countries. Legal deposit 2026/10/6201 (Arabic) and
-2026/10/6206 (English) at the National Library of Jordan, with ISBNs for print and e-book.
-[Read it free](https://www.godsvastworld.com).
+**God's Vast World: A Photographic Atlas of the Countries of the World** · *First edition, 2026*<br>
+Arabic and English editions, registered with the National Library of Jordan under legal deposit,
+with ISBNs for print and e-book. [Read it free](https://www.godsvastworld.com).
 
 ---
 
@@ -261,18 +291,34 @@ AI is part of how I build, how I test and what I research: I ship AI features in
 
 ---
 
-## Background
+## Experience
 
-- **Bilingual generative AI evaluator, DataAnnotation (2026):** red teamed large language models and rated responses for RLHF in Arabic and English.
-- **Business Information Technology**, the Hashemite University, Jordan.
-- **Languages:** Arabic (native), English (professional working proficiency).
+**Bilingual Generative AI Evaluator** · DataAnnotation · *Contract, remote, 2026*<br>
+Red teamed large language models with adversarial prompts in Arabic and English, validated cross
+lingual answers for accuracy and cultural nuance, and rated and ranked responses for RLHF.
+
+**Founder and full stack developer** · Plotzy, Zaytoun · *Independent*<br>
+Designed, built, launched and maintain both platforms end to end, from the database to payments.
+
+**Web developer** · *Freelance*<br>
+Websites and ordering systems for small businesses in Jordan and Saudi Arabia: a restaurant, a home
+kitchen, a streetwear brand, a coffee house and a content page.
+
+**Before software:** freelance B2B broker and market analyst on Binance (stocks and crypto, risk
+assessment), vehicle appraisal, dispatch and quality assurance for an auto business in Illinois,
+and customer service for Detroit Axle.
+
+## Education
+
+**Bachelor of Business Information Technology** · The Hashemite University, Jordan<br>
+Arabic (native) · English (professional working proficiency)
 
 <details>
-<summary><b>37 certifications</b> from Anthropic, Google, IBM, Cisco, Apple, Stanford Online, the University of Cambridge and Huawei</summary>
+<summary><b>Certifications</b> from Anthropic, Google, IBM, Cisco, Apple, Stanford Online, the University of Cambridge and Huawei</summary>
 
 <br>
 
-**Anthropic (16):** Claude Code in Action · Claude with the Anthropic API · Claude with Google Vertex AI · Claude with Amazon Bedrock · Introduction to Model Context Protocol · Model Context Protocol: Advanced Topics · Introduction to Agent Skills · Introduction to Subagents · Claude 101 · Introduction to Claude Cowork · AI Fluency: Framework and Foundations · AI Fluency: AI Capabilities and Limitations · AI Fluency for Educators · AI Fluency for Students · AI Fluency for Nonprofits · Teaching the AI Fluency Framework
+**Anthropic:** Claude Code in Action · Claude with the Anthropic API · Claude with Google Vertex AI · Claude with Amazon Bedrock · Introduction to Model Context Protocol · Model Context Protocol: Advanced Topics · Introduction to Agent Skills · Introduction to Subagents · Claude 101 · Introduction to Claude Cowork · AI Fluency: Framework and Foundations · AI Fluency: AI Capabilities and Limitations · AI Fluency for Educators · AI Fluency for Students · AI Fluency for Nonprofits · Teaching the AI Fluency Framework
 
 **Other AI:** Google Gemini Certified Educator and Faculty · Google Gemini Certified University Student · Google Certified Educator Level 2 · IBM Artificial Intelligence Fundamentals · Cisco AI Fundamentals · Huawei HCCDA AI · University of Maryland AI and Career Empowerment · OpenAI ChatGPT for Everyone · Learn Prompting Advanced Prompt Hacking · Semrush AI PR Toolkit
 
@@ -281,14 +327,3 @@ AI is part of how I build, how I test and what I research: I ship AI features in
 **Business and academic:** Stanford Online Introduction to Logic · University of Cambridge Forensic Science, DNA Analysis · Keller Williams Real Estate Agent, Manage a Real Estate Business, Clients for Life with Buyers and Sellers, Sales Fundamentals, The Principles of Real Estate
 
 </details>
-
----
-
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/faresadel07/faresadel07/output/snake-dark.svg">
-  <img alt="Contribution snake" src="https://raw.githubusercontent.com/faresadel07/faresadel07/output/snake.svg" width="100%">
-</picture>
-
-</div>
