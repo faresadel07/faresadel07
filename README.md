@@ -7,7 +7,7 @@
 [![Plotzy](https://img.shields.io/badge/plotzy.co-0d1117?style=flat-square&logo=bookstack&logoColor=39d353)](https://plotzy.co)
 [![Zaytoun](https://img.shields.io/badge/zaytoun.online-0d1117?style=flat-square&logo=foodpanda&logoColor=39d353)](https://zaytoun.online)
 [![God's Vast World](https://img.shields.io/badge/godsvastworld.com-0d1117?style=flat-square&logo=googleearth&logoColor=39d353)](https://www.godsvastworld.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/fares-hamdan-428882305)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square)](https://www.linkedin.com/in/fares-hamdan-428882305)
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0002--7140--3950-A6CE39?style=flat-square&logo=orcid&logoColor=white)](https://orcid.org/0009-0002-7140-3950)
 ![Open to work](https://img.shields.io/badge/Open%20to%20work-full%20time%20and%20contract-39d353?style=flat-square)
 
@@ -146,7 +146,7 @@ Arabic and English editions, 1,026 pages, 196 countries. Legal deposit 2026/10/6
 
 **AI**
 ![Claude](https://img.shields.io/badge/Claude%20API-D97757?style=flat-square&logo=claude&logoColor=white)
-![OpenAI](https://img.shields.io/badge/OpenAI%20SDK-412991?style=flat-square&logo=openai&logoColor=white)
+![OpenAI](https://img.shields.io/badge/OpenAI%20SDK-412991?style=flat-square)
 ![Groq](https://img.shields.io/badge/Groq-F55036?style=flat-square)
 ![MCP](https://img.shields.io/badge/Model%20Context%20Protocol-000000?style=flat-square&logo=anthropic&logoColor=white)
 ![RLHF](https://img.shields.io/badge/RLHF%20and%20red%20teaming-39d353?style=flat-square)
