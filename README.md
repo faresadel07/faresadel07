@@ -7,7 +7,6 @@
 [![Plotzy](https://img.shields.io/badge/plotzy.co-0d1117?style=flat-square&logo=bookstack&logoColor=39d353)](https://plotzy.co)
 [![Zaytoun](https://img.shields.io/badge/zaytoun.online-0d1117?style=flat-square&logo=foodpanda&logoColor=39d353)](https://zaytoun.online)
 [![God's Vast World](https://img.shields.io/badge/godsvastworld.com-0d1117?style=flat-square&logo=googleearth&logoColor=39d353)](https://www.godsvastworld.com)
-[![Cerebley](https://img.shields.io/badge/Cerebley%20radiology%20guide-0d1117?style=flat-square&logo=googlechrome&logoColor=39d353)](https://faresadel07.github.io/cerebley/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square)](https://www.linkedin.com/in/fares-hamdan-428882305)
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0002--7140--3950-A6CE39?style=flat-square&logo=orcid&logoColor=white)](https://orcid.org/0009-0002-7140-3950)
 ![Open to work](https://img.shields.io/badge/Open%20to%20work-full%20time%20and%20contract-39d353?style=flat-square)
